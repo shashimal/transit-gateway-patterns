@@ -1,0 +1,20 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Ignored default folder with query files
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+/.idea/
+/centralized-egress-internet-traffic/.terraform.lock.hcl
+/centralized-egress-internet-traffic/terraform.tfstate
+/centralized-egress-internet-traffic/terraform.tfstate.backup
+/region-peering/terraform.tfstate
+/region-peering/terraform.tfstate.backup
+/region-peering/.terraform.lock.hcl
+/restricted-tgw-routes/.terraform.lock.hcl
+/restricted-tgw-routes/terraform.tfstate
+/restricted-tgw-routes/terraform.tfstate.backup
