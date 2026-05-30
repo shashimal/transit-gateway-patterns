@@ -18,3 +18,13 @@
 /restricted-tgw-routes/.terraform.lock.hcl
 /restricted-tgw-routes/terraform.tfstate
 /restricted-tgw-routes/terraform.tfstate.backup
+/centralized-egress-internet-traffic/.terraform/
+/default-tgw-routes/.terraform/
+/default-tgw-routes/.terraform.lock.hcl
+/default-tgw-routes/terraform.tfstate
+/default-tgw-routes/terraform.tfstate.backup
+/default-tgw-routes/
+/region-peering/terraform.tfstate
+/region-peering/terraform.tfstate.backup
+/region-peering/.terraform.lock.hcl
+/region-peering/.terraform/
